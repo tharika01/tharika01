@@ -41,7 +41,7 @@ LLM agents that resolve thousands of customer cases a day, where every country f
 </td>
 <td width="50%" valign="top">
 
-### Turning expert knowledge into AI
+### Turning expert knowledge into Agents
 **@ Maersk**
 
 A lot of what experts know is never written down, so I go and ask.
