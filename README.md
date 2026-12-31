@@ -14,7 +14,7 @@
 
 </div>
 
-I'm an AI engineer at **Maersk** 🚢, where I build LLM agents, RAG systems and the evaluations that tell us whether they actually work.
+I'm an AI engineer at **Maersk** 🚢, where I build AI agents, RAG systems and the evaluations that tell us whether they actually work.
 
 My journey into engineering was sparked by a deep passion for AI, especially what it could do for **medicine** 🩺. I'm driven by curiosity and a love for learning 📚. Whenever I can, I pick the work that makes a real difference to the people at the other end.
 
@@ -31,7 +31,7 @@ I love understanding how things work under the hood, from the architectures behi
 ### Making AI agents reliable
 **@ Maersk**
 
-LLM agents that resolve thousands of customer cases a day, where every country follows its own process.
+AI agents that resolve thousands of customer cases a day, where every country follows its own process.
 
 - Helped raise response accuracy **~30% → ~50%**
 - Taught agents to load only the data they need
