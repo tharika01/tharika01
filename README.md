@@ -1,10 +1,10 @@
 <div align="center">
 
 <img src="./banner.svg" alt="Tharika Vikas Srinivasa · AI Engineer" width="100%"/>
-
+<!-- 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=3A6EA5&center=true&vCenter=true&width=680&lines=Curious+About+Everything+Tech;Always+Learning+Something+New;Building+Reliable+Agentic+AI+Systems" alt="Typing intro"/>
-</a>
+</a> -->
 
 <br/>
 
